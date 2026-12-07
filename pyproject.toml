@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stripe-migration-verification"
+version = "1.0.0"
+description = "Two stripe mappings with crash-safe per-stripe migration, replication log and verification"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["stripe_migration"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
